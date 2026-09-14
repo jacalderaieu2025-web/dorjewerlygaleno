@@ -1,0 +1,45 @@
+{
+  "negocio": {
+    "nombre": "Dor Jewelry",
+    "ciudad": "San Pedro Sula, Honduras",
+    "barrio": "Barrio Las Piedras",
+    "direccion": "Barrio Las Piedras, entre 4 y 5 calle, 18 avenida, frente al parqueo de Pat's, San Pedro Sula",
+    "whatsapp": "+504 8884-2814",
+    "horario": "Lunes a sábado"
+  },
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Aritos",
+      "categoria": "Aritos",
+      "precio": "L. 25",
+      "cantidad_disponible": 1,
+      "imagen": "images/arito1.jpg",
+      "estado": "Activo"
+    },
+    {
+      "id": 2,
+      "nombre": "Aritos",
+      "categoria": "Aritos",
+      "precio": "L. 30",
+      "cantidad_disponible": 1,
+      "imagen": "images/arito2.jpg",
+      "estado": "Activo"
+    },
+    {
+      "id": 3,
+      "nombre": "Aritos Dorados Grandes",
+      "categoria": "Aritos",
+      "precio": "L. 50",
+      "cantidad_disponible": 1,
+      "imagen": "images/arito3.jpg",
+      "estado": "Activo"
+    }
+  ],
+  "categorias": [
+    "Anillos",
+    "Collares",
+    "Aritos",
+    "Pulseras"
+  ]
+}

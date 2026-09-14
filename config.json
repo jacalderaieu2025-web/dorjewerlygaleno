@@ -1,0 +1,31 @@
+{
+  "proyecto": "Dor Jewelry — Sitio Web",
+  "version": "1.0",
+  "netlify_url": "[actualizar con URL de Netlify]",
+  "google_sheets_url": "https://docs.google.com/spreadsheets/d/1xtOLLVoIeudEeWb5152mhQ-FQZhovcl3UKP6e0ehHU0/",
+  "propietario": "Claudia (Dor Jewelry)",
+  "desarrollador": "Jorge + Claude",
+  "tecnologia": {
+    "frontend": "HTML5 + CSS3",
+    "hosting": "Netlify (gratis)",
+    "fuente_datos": "Google Sheets → JSON"
+  },
+  "diseño": {
+    "paleta": {
+      "ivory": "#F7F3EA",
+      "ink": "#1C1A17",
+      "gold": "#9C7A3C"
+    },
+    "tipografia": {
+      "titulos": "Cormorant Garamond (serif)",
+      "cuerpo": "Jost (sans-serif)"
+    }
+  },
+  "tareas_pendientes": [
+    "Subir fotos de productos a /images/",
+    "Agregar foto de fachada del local",
+    "Agregar foto del parqueo",
+    "Expandir colección (anillos, collares, pulseras)",
+    "Opcional: integración con WhatsApp Business API"
+  ]
+}
